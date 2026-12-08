@@ -1,0 +1,1 @@
+{"name":"Morse Code Translator","short_name":"Morse Translator","description":"Translate text and International Morse code.","start_url":"/","display":"standalone","background_color":"#111315","theme_color":"#111315","lang":"en","scope":"/","icons":[{"src":"/favicon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}]}
